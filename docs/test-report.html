@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Pytest Report — Inventory Reservation Engine</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background: #0f172a;
+    color: #e2e8f0;
+    padding: 32px;
+    width: 1120px;
+  }
+  .card {
+    background: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.45);
+  }
+  .header {
+    padding: 24px 28px;
+    border-bottom: 1px solid #334155;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .title h1 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #f8fafc;
+    letter-spacing: -0.01em;
+  }
+  .title p {
+    margin-top: 4px;
+    font-size: 13px;
+    color: #94a3b8;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+  .banner-pass {
+    background: rgba(16, 185, 129, 0.14);
+    border: 1px solid rgba(16, 185, 129, 0.45);
+    color: #34d399;
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.02em;
+  }
+  .banner-fail {
+    background: rgba(239, 68, 68, 0.14);
+    border: 1px solid rgba(239, 68, 68, 0.45);
+    color: #f87171;
+    padding: 8px 16px;
+    border-radius: 999px;
+    font-size: 13px;
+    font-weight: 700;
+  }
+  .metrics {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+    padding: 18px 28px;
+    background: #162032;
+    border-bottom: 1px solid #334155;
+  }
+  .metric {
+    background: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 10px;
+    padding: 12px 14px;
+  }
+  .metric .label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #64748b;
+  }
+  .metric .value {
+    margin-top: 4px;
+    font-size: 20px;
+    font-weight: 700;
+    color: #f1f5f9;
+  }
+  .metric.ok .value { color: #34d399; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  thead th {
+    text-align: left;
+    padding: 10px 14px;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #94a3b8;
+    background: #172133;
+    border-bottom: 1px solid #334155;
+  }
+  thead th:first-child { padding-left: 28px; }
+  thead th:last-child { padding-right: 28px; text-align: right; }
+  tbody td {
+    padding: 8.5px 14px;
+    border-bottom: 1px solid #263349;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size: 12.2px;
+  }
+  tbody tr:last-child td { border-bottom: none; }
+  tbody td:first-child { padding-left: 28px; }
+  tbody td:last-child { padding-right: 28px; text-align: right; }
+  tbody tr:hover { background: rgba(51, 65, 85, 0.25); }
+  .num { color: #64748b; width: 52px; }
+  .mod { color: #38bdf8; width: 190px; }
+  .name { color: #e2e8f0; }
+  .dur { color: #94a3b8; width: 90px; text-align: right; }
+  .badge {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 999px;
+    font-size: 10.5px;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+  }
+  .badge-pass {
+    background: rgba(16, 185, 129, 0.16);
+    color: #34d399;
+    border: 1px solid rgba(16, 185, 129, 0.35);
+  }
+  .badge-fail {
+    background: rgba(239, 68, 68, 0.16);
+    color: #f87171;
+    border: 1px solid rgba(239, 68, 68, 0.35);
+  }
+  .footer {
+    padding: 12px 28px;
+    background: #162032;
+    border-top: 1px solid #334155;
+    display: flex;
+    justify-content: space-between;
+    font-size: 11.5px;
+    color: #94a3b8;
+    font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="header">
+      <div class="title">
+        <h1>Inventory Reservation Engine — Automated Test Report</h1>
+        <p>python -m pytest -v --tb=short &nbsp;·&nbsp; Python 3.14.3 &nbsp;·&nbsp; pytest 9.1.1 &nbsp;·&nbsp; win32</p>
+      </div>
+      <div class="banner-pass">25 PASSED, 0 FAILED</div>
+    </div>
+    <div class="metrics">
+      <div class="metric"><div class="label">Collected</div><div class="value">25</div></div>
+      <div class="metric ok"><div class="label">Passed</div><div class="value">25</div></div>
+      <div class="metric"><div class="label">Failed / Errors</div><div class="value">0</div></div>
+      <div class="metric"><div class="label">Skipped</div><div class="value">0</div></div>
+      <div class="metric"><div class="label">Duration</div><div class="value">15.00s</div></div>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Module</th>
+          <th>Test Case</th>
+          <th style="text-align:right">Duration</th>
+          <th>Status</th>
+        </tr>
+      </thead>
+      <tbody>
+        
+            <tr>
+              <td class="num">01</td>
+              <td class="mod">test_api</td>
+              <td class="name">test_api_health_and_localized_catalog</td>
+              <td class="dur">0.137s</td>
+              <td class="status"><span class="badge badge-pass">PASSED</span></td>
+            </tr>
+            <tr>
+              <td class="num">02</td>
+              <td class="mod">test_api</td>
+              <td class="name">test_api_full_reservation_lifecycle_and_localized_errors</td>
+              <td class="dur">0.126s</td>
+              <td class="status"><span class="badge badge-pass">PASSED</span></td>
+            </tr>
+            <tr>
+              <td class="num">03</td>
+              <td class="mod">test_api</td>
+              <td class="name">test_api_concurrent_http_reservations_no_overselling</td>
+              <td class="dur">0.986s</td>
+              <td class="status"><span class="badge badge-pass">PASSED</span></td>
+            </tr>
+            <tr>
+              <td class="num">04</td>
+              <td class="mod">test_concurrency</td>
+              <td class="name">test_flash_sale_burst_prevents_overselling</td>
+              <td class="dur">3.281s</td>
+              <td class="status"><span class="badge badge-pass">PASSED</span></td>
+            </tr>
+            <tr>
+              <td class="num">05</td>
+              <td class="mod">test_concurrency</td>
+              <td class="name">test_variable_quantity_parallel_orders_preserve_invariants</td>
+              <td class="dur">3.396s</td>
+              <td class="status"><span class="badge badge-pass">PASSED</span></td>
+            </tr>
+            <tr>
+              <td class="num">06</td>
+              <td class="mod">test_concurrency</td>
+              <td class="name">test_concurrent_duplicate_idempotency_deducts_once</td>
+              <td class="dur">0.438s</td>
+              <td class="status"><span class="badge badge-pass">PASSED</span></td>
+            </tr>
+            <tr>
+              <td class="num">07</td>
+              <td class="mod">test_concurrency</td>
+              <td class="name">test_opposing_multi_item_carts_never_deadlock</td>
+              <td class="dur">1.057s</td>
+              <td class="status"><span class="badge badge-pass">PASSED</span></td>
+            </tr>
+            <tr>
+              <td class="num">08</td>
+              <td class="mod">test_concurrency</td>
+              <td class="name">test_mixed_reserve_confirm_release_storm_matches_ledger</td>
+              <td class="dur">2.130s</td>
+              <td class="status"><span class="badge badge-pass">PASSED</span></td>
+            </tr>
+            <tr>
+              <td class="num">09</td>
+              <td class="mod">test_expiry_sweeper</td>
+              <td class="name">test_sweeper_releases_only_expired_reservations_and_is_idempotent</td>
+              <td class="dur">0.231s</td>
+              <td class="status"><span class="badge badge-pass">PASSED</span></td>
+            </tr>
+            <tr>
+              <td class="num">10</td>
+              <td class="mod">test_expiry_sweeper</td>
+              <td class="name">test_background_thread_automatically_releases_stale_holds</td>
+              <td class="dur">0.235s</td>
+              <td class="status"><span class="badge badge-pass">PASSED</span></td>
+            </tr>
+            <tr>
+              <td class="num">11</td>
+              <td class="mod">test_expiry_sweeper</td>
+              <td class="name">test_lazy_expiry_blocks_confirm_before_sweeper_runs</td>
+              <td class="dur">0.151s</td>
+              <td class="status"><span class="badge badge-pass">PASSED</span></td>
+            </tr>
+            <tr>
+              <td class="num">12</td>
+              <td class="mod">test_expiry_sweeper</td>
+              <td class="name">test_confirm_vs_expire_race_has_single_winner</td>
+              <td class="dur">1.136s</td>
+              <td class="status"><span class="badge badge-pass">PASSED</span></td>
+            </tr>
+            <tr>
+              <td class="num">13</td>
+              <td class="mod">test_expiry_sweeper</td>
+              <td class="name">test_sweeper_respects_batch_size_cap</td>
+              <td class="dur">0.196s</td>
+              <td class="status"><span class="badge badge-pass">PASSED</span></td>
+            </tr>
+            <tr>
+              <td class="num">14</td>
+              <td class="mod">test_i18n</td>
+              <td class="name">test_locale_catalogs_have_exact_key_and_placeholder_parity</td>
+              <td class="dur">0.003s</td>
+              <td class="status"><span class="badge badge-pass">PASSED</span></td>
+            </tr>
+            <tr>
+              <td class="num">15</td>
+              <td class="mod">test_i18n</td>
+              <td class="name">test_hindi_and_gujarati_catalogs_use_native_scripts</td>
+              <td class="dur">0.002s</td>
+              <td class="status"><span class="badge badge-pass">PASSED</span></td>
+            </tr>
+            <tr>
+              <td class="num">16</td>
+              <td class="mod">test_i18n</td>
+              <td class="name">test_bcp47_and_accept_language_negotiation</td>
+              <td class="dur">0.002s</td>
+              <td class="status"><span class="badge badge-pass">PASSED</span></td>
+            </tr>
+            <tr>
+              <td class="num">17</td>
+              <td class="mod">test_i18n</td>
+              <td class="name">test_all_domain_exceptions_and_enums_map_to_catalog_keys</td>
+              <td class="dur">0.002s</td>
+              <td class="status"><span class="badge badge-pass">PASSED</span></td>
+            </tr>
+            <tr>
+              <td class="num">18</td>
+              <td class="mod">test_i18n</td>
+              <td class="name">test_localized_error_payload_and_catalog_labels</td>
+              <td class="dur">0.074s</td>
+              <td class="status"><span class="badge badge-pass">PASSED</span></td>
+            </tr>
+            <tr>
+              <td class="num">19</td>
+              <td class="mod">test_reservations</td>
+              <td class="name">test_single_item_reserve_and_confirm_preserves_total</td>
+              <td class="dur">0.103s</td>
+              <td class="status"><span class="badge badge-pass">PASSED</span></td>
+            </tr>
+            <tr>
+              <td class="num">20</td>
+              <td class="mod">test_reservations</td>
+              <td class="name">test_multi_item_reservation_merges_duplicates_and_rolls_back_atomically</td>
+              <td class="dur">0.091s</td>
+              <td class="status"><span class="badge badge-pass">PASSED</span></td>
+            </tr>
+            <tr>
+              <td class="num">21</td>
+              <td class="mod">test_reservations</td>
+              <td class="name">test_release_reservation_restores_stock_and_blocks_confirm</td>
+              <td class="dur">0.106s</td>
+              <td class="status"><span class="badge badge-pass">PASSED</span></td>
+            </tr>
+            <tr>
+              <td class="num">22</td>
+              <td class="mod">test_reservations</td>
+              <td class="name">test_idempotency_returns_existing_and_rejects_mismatched_payload</td>
+              <td class="dur">0.102s</td>
+              <td class="status"><span class="badge badge-pass">PASSED</span></td>
+            </tr>
+            <tr>
+              <td class="num">23</td>
+              <td class="mod">test_reservations</td>
+              <td class="name">test_restock_and_audit_ledger_match_stock_snapshot</td>
+              <td class="dur">0.151s</td>
+              <td class="status"><span class="badge badge-pass">PASSED</span></td>
+            </tr>
+            <tr>
+              <td class="num">24</td>
+              <td class="mod">test_reservations</td>
+              <td class="name">test_validation_and_not_found_errors</td>
+              <td class="dur">0.083s</td>
+              <td class="status"><span class="badge badge-pass">PASSED</span></td>
+            </tr>
+            <tr>
+              <td class="num">25</td>
+              <td class="mod">test_reservations</td>
+              <td class="name">test_sqlite_check_constraint_blocks_negative_stock</td>
+              <td class="dur">0.083s</td>
+              <td class="status"><span class="badge badge-pass">PASSED</span></td>
+            </tr>
+      </tbody>
+    </table>
+    <div class="footer">
+      <span>Locales verified: en · hi (हिन्दी) · gu (ગુજરાતી)</span>
+      <span>Source: junit.xml &nbsp;·&nbsp; 2026-12-19T11:44:40.892273+05:30</span>
+    </div>
+  </div>
+</body>
+</html>

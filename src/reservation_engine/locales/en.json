@@ -1,0 +1,61 @@
+{
+  "status.active": "Active",
+  "status.confirmed": "Confirmed",
+  "status.released": "Released",
+  "status.expired": "Expired",
+
+  "event.restock": "Stock Added",
+  "event.reserve": "Stock Reserved",
+  "event.confirm": "Reservation Confirmed",
+  "event.release": "Reservation Released",
+  "event.expire": "Reservation Expired",
+
+  "reservation.created": "Reserved {item_count} item line(s) for order {order_id} until {expires_at}.",
+  "reservation.confirmed": "Reservation {reservation_id} for order {order_id} is confirmed.",
+  "reservation.released": "Reservation {reservation_id} for order {order_id} has been released.",
+  "reservation.expired": "Reservation {reservation_id} for order {order_id} expired and stock was returned.",
+  "reservation.fetched": "Reservation {reservation_id} retrieved.",
+
+  "inventory.created": "SKU {sku} initialized with {quantity} unit(s).",
+  "inventory.restocked": "Added {quantity} unit(s) to SKU {sku}. Available stock: {available}.",
+  "inventory.fetched": "Stock snapshot for SKU {sku} retrieved.",
+  "inventory.list_fetched": "Retrieved {count} SKU(s).",
+
+  "sweeper.started": "Expiry sweeper started (interval: {interval_seconds}s, batch size: {batch_size}).",
+  "sweeper.stopped": "Expiry sweeper stopped.",
+  "sweeper.cycle_completed": "Sweep finished: scanned {scanned}, expired {expired}, skipped {skipped}, errors {errors} in {duration_ms} ms.",
+
+  "api.health_ok": "Inventory Reservation Engine is running.",
+  "api.locale_label": "English",
+
+  "error.validation_failed": "Validation failed for field '{field}': {reason_text}.",
+  "error.reason.empty": "value must not be empty",
+  "error.reason.must_be_positive": "value must be greater than zero",
+  "error.reason.must_be_non_negative": "value must be zero or greater",
+  "error.reason.empty_items": "at least one item is required",
+  "error.reason.invalid_sku_format": "SKU contains unsupported characters",
+  "error.reason.invalid_locale": "locale code is invalid",
+  "error.reason.exceeds_max_ttl": "TTL exceeds the maximum allowed duration",
+  "error.sku_not_found": "Product SKU '{sku}' was not found.",
+  "error.sku_already_exists": "Product SKU '{sku}' already exists.",
+  "error.reservation_not_found": "Reservation '{reservation_id}' was not found.",
+  "error.insufficient_stock": "Insufficient stock for '{sku}'. Requested {requested}, available {available}.",
+  "error.reservation_not_active": "Reservation '{reservation_id}' cannot transition to '{target_status}' because its status is '{current_status}'.",
+  "error.reservation_expired": "Reservation '{reservation_id}' expired at {expires_at} and cannot be confirmed.",
+  "error.idempotency_conflict": "Idempotency key '{idempotency_key}' was already used with a different order payload.",
+  "error.concurrency_conflict": "High demand caused a temporary stock conflict for '{sku}'. Please try again.",
+  "error.database_error": "A storage error occurred while processing the inventory request.",
+  "error.internal_error": "An unexpected error occurred. Please try again later.",
+
+  "catalog.kurta_chanderi": "Chanderi Silk Straight Kurta",
+  "catalog.saree_banarasi": "Banarasi Katan Zari Saree",
+  "catalog.lehenga_mirror": "Mirror-Work Festive Lehenga",
+  "catalog.sherwani_silk": "Ivory Raw Silk Sherwani",
+  "catalog.dupatta_bandhani": "Bandhani Silk Dupatta",
+
+  "color.crimson": "Crimson Red",
+  "color.gold": "Antique Gold",
+  "color.rani_pink": "Rani Pink",
+  "color.ivory": "Ivory",
+  "color.mustard": "Mustard Yellow"
+}

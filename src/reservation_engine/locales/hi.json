@@ -1,0 +1,61 @@
+{
+  "status.active": "सक्रिय",
+  "status.confirmed": "पुष्ट",
+  "status.released": "मुक्त",
+  "status.expired": "समाप्त",
+
+  "event.restock": "स्टॉक जोड़ा गया",
+  "event.reserve": "स्टॉक आरक्षित",
+  "event.confirm": "आरक्षण की पुष्टि",
+  "event.release": "आरक्षण मुक्त",
+  "event.expire": "आरक्षण समाप्त",
+
+  "reservation.created": "ऑर्डर {order_id} के लिए {item_count} आइटम लाइनें {expires_at} तक आरक्षित की गईं।",
+  "reservation.confirmed": "ऑर्डर {order_id} का आरक्षण {reservation_id} पुष्ट हो गया है।",
+  "reservation.released": "ऑर्डर {order_id} का आरक्षण {reservation_id} मुक्त कर दिया गया है।",
+  "reservation.expired": "ऑर्डर {order_id} का आरक्षण {reservation_id} समाप्त हो गया और स्टॉक वापस जोड़ दिया गया।",
+  "reservation.fetched": "आरक्षण {reservation_id} का विवरण प्राप्त हुआ।",
+
+  "inventory.created": "SKU {sku} को {quantity} इकाई(यों) के साथ शुरू किया गया।",
+  "inventory.restocked": "SKU {sku} में {quantity} इकाई(याँ) जोड़ी गईं। उपलब्ध स्टॉक: {available}।",
+  "inventory.fetched": "SKU {sku} का स्टॉक विवरण प्राप्त हुआ।",
+  "inventory.list_fetched": "{count} SKU प्राप्त हुए।",
+
+  "sweeper.started": "समाप्ति स्वीपर शुरू हुआ (अंतराल: {interval_seconds} सेकंड, बैच आकार: {batch_size})।",
+  "sweeper.stopped": "समाप्ति स्वीपर बंद हुआ।",
+  "sweeper.cycle_completed": "स्वीप पूर्ण: {duration_ms} मि.से. में {scanned} जाँचे गए, {expired} समाप्त किए गए, {skipped} छोड़े गए, {errors} त्रुटियाँ।",
+
+  "api.health_ok": "इन्वेंटरी आरक्षण इंजन चालू है।",
+  "api.locale_label": "हिन्दी",
+
+  "error.validation_failed": "फ़ील्ड '{field}' का सत्यापन विफल रहा: {reason_text}।",
+  "error.reason.empty": "मान खाली नहीं होना चाहिए",
+  "error.reason.must_be_positive": "मान शून्य से अधिक होना चाहिए",
+  "error.reason.must_be_non_negative": "मान शून्य या उससे अधिक होना चाहिए",
+  "error.reason.empty_items": "कम से कम एक आइटम आवश्यक है",
+  "error.reason.invalid_sku_format": "SKU में अमान्य अक्षर हैं",
+  "error.reason.invalid_locale": "लोकेल कोड अमान्य है",
+  "error.reason.exceeds_max_ttl": "TTL अधिकतम अनुमत अवधि से अधिक है",
+  "error.sku_not_found": "उत्पाद SKU '{sku}' नहीं मिला।",
+  "error.sku_already_exists": "उत्पाद SKU '{sku}' पहले से मौजूद है।",
+  "error.reservation_not_found": "आरक्षण '{reservation_id}' नहीं मिला।",
+  "error.insufficient_stock": "'{sku}' के लिए पर्याप्त स्टॉक नहीं है। माँग {requested}, उपलब्ध {available}।",
+  "error.reservation_not_active": "आरक्षण '{reservation_id}' को '{target_status}' स्थिति में नहीं बदला जा सकता क्योंकि इसकी वर्तमान स्थिति '{current_status}' है।",
+  "error.reservation_expired": "आरक्षण '{reservation_id}' {expires_at} पर समाप्त हो चुका है और इसकी पुष्टि नहीं की जा सकती।",
+  "error.idempotency_conflict": "आइडेम्पोटेंसी कुंजी '{idempotency_key}' का उपयोग पहले ही अलग ऑर्डर विवरण के साथ किया जा चुका है।",
+  "error.concurrency_conflict": "अधिक माँग के कारण '{sku}' के लिए अस्थायी स्टॉक टकराव हुआ। कृपया पुनः प्रयास करें।",
+  "error.database_error": "इन्वेंटरी अनुरोध को संसाधित करते समय संग्रहण त्रुटि हुई।",
+  "error.internal_error": "एक अप्रत्याशित त्रुटि हुई। कृपया बाद में पुनः प्रयास करें।",
+
+  "catalog.kurta_chanderi": "चंदेरी सिल्क स्ट्रेट कुर्ता",
+  "catalog.saree_banarasi": "बनारसी कतान ज़री साड़ी",
+  "catalog.lehenga_mirror": "मिरर-वर्क फेस्टिव लहंगा",
+  "catalog.sherwani_silk": "आइवरी रॉ सिल्क शेरवानी",
+  "catalog.dupatta_bandhani": "बांधनी सिल्क दुपट्टा",
+
+  "color.crimson": "गहरा लाल",
+  "color.gold": "एंटीक गोल्ड",
+  "color.rani_pink": "रानी पिंक",
+  "color.ivory": "आइवरी",
+  "color.mustard": "सरसों पीला"
+}

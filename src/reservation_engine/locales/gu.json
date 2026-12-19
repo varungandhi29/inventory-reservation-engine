@@ -1,0 +1,61 @@
+{
+  "status.active": "સક્રિય",
+  "status.confirmed": "પુષ્ટ",
+  "status.released": "મુક્ત",
+  "status.expired": "સમાપ્ત",
+
+  "event.restock": "સ્ટોક ઉમેરાયો",
+  "event.reserve": "સ્ટોક આરક્ષિત",
+  "event.confirm": "આરક્ષણની પુષ્ટિ",
+  "event.release": "આરક્ષણ મુક્ત",
+  "event.expire": "આરક્ષણ સમાપ્ત",
+
+  "reservation.created": "ઓર્ડર {order_id} માટે {item_count} આઇટમ લાઇન {expires_at} સુધી આરક્ષિત કરવામાં આવી છે.",
+  "reservation.confirmed": "ઓર્ડર {order_id} નું આરક્ષણ {reservation_id} પુષ્ટ થયું છે.",
+  "reservation.released": "ઓર્ડર {order_id} નું આરક્ષણ {reservation_id} મુક્ત કરવામાં આવ્યું છે.",
+  "reservation.expired": "ઓર્ડર {order_id} નું આરક્ષણ {reservation_id} સમાપ્ત થયું અને સ્ટોક પાછો ઉમેરાયો.",
+  "reservation.fetched": "આરક્ષણ {reservation_id} ની વિગત મળી.",
+
+  "inventory.created": "SKU {sku} ને {quantity} એકમ સાથે શરૂ કરવામાં આવ્યો.",
+  "inventory.restocked": "SKU {sku} માં {quantity} એકમ ઉમેરાયા. ઉપલબ્ધ સ્ટોક: {available}.",
+  "inventory.fetched": "SKU {sku} નો સ્ટોક અહેવાલ મળ્યો.",
+  "inventory.list_fetched": "{count} SKU મળ્યા.",
+
+  "sweeper.started": "સમાપ્તિ સ્વીપર શરૂ થયો (અંતરાલ: {interval_seconds} સેકન્ડ, બેચ કદ: {batch_size}).",
+  "sweeper.stopped": "સમાપ્તિ સ્વીપર બંધ થયો.",
+  "sweeper.cycle_completed": "સ્વીપ પૂર્ણ: {duration_ms} મિ.સે. માં {scanned} તપાસ્યા, {expired} સમાપ્ત થયા, {skipped} છોડ્યા, {errors} ભૂલો.",
+
+  "api.health_ok": "ઇન્વેન્ટરી આરક્ષણ એન્જિન ચાલુ છે.",
+  "api.locale_label": "ગુજરાતી",
+
+  "error.validation_failed": "ફીલ્ડ '{field}' ની ચકાસણી નિષ્ફળ ગઈ: {reason_text}.",
+  "error.reason.empty": "મૂલ્ય ખાલી ન હોવું જોઈએ",
+  "error.reason.must_be_positive": "મૂલ્ય શૂન્ય કરતાં વધુ હોવું જોઈએ",
+  "error.reason.must_be_non_negative": "મૂલ્ય શૂન્ય અથવા તેથી વધુ હોવું જોઈએ",
+  "error.reason.empty_items": "ઓછામાં ઓછી એક આઇટમ જરૂરી છે",
+  "error.reason.invalid_sku_format": "SKU માં અમાન્ય અક્ષરો છે",
+  "error.reason.invalid_locale": "લોકેલ કોડ અમાન્ય છે",
+  "error.reason.exceeds_max_ttl": "TTL મહત્તમ માન્ય સમયગાળા કરતાં વધુ છે",
+  "error.sku_not_found": "ઉત્પાદન SKU '{sku}' મળ્યો નથી.",
+  "error.sku_already_exists": "ઉત્પાદન SKU '{sku}' પહેલેથી જ અસ્તિત્વમાં છે.",
+  "error.reservation_not_found": "આરક્ષણ '{reservation_id}' મળ્યું નથી.",
+  "error.insufficient_stock": "'{sku}' માટે પૂરતો સ્ટોક નથી. માંગ {requested}, ઉપલબ્ધ {available}.",
+  "error.reservation_not_active": "આરક્ષણ '{reservation_id}' ને '{target_status}' સ્થિતિમાં બદલી શકાય નહીં કારણ કે તેની વર્તમાન સ્થિતિ '{current_status}' છે.",
+  "error.reservation_expired": "આરક્ષણ '{reservation_id}' {expires_at} ના રોજ સમાપ્ત થઈ ગયું છે અને તેની પુષ્ટિ કરી શકાતી નથી.",
+  "error.idempotency_conflict": "આઇડેમ્પોટન્સી કી '{idempotency_key}' નો ઉપયોગ પહેલેથી જ અલગ ઓર્ડર વિગત સાથે થયેલો છે.",
+  "error.concurrency_conflict": "વધુ માંગને કારણે '{sku}' માટે અસ્થાયી સ્ટોક સંઘર્ષ થયો. કૃપા કરીને ફરી પ્રયાસ કરો.",
+  "error.database_error": "ઇન્વેન્ટરી વિનંતી પર પ્રક્રિયા કરતી વખતે સંગ્રહ ભૂલ થઈ.",
+  "error.internal_error": "અણધારી ભૂલ આવી. કૃપા કરીને થોડી વાર પછી ફરી પ્રયાસ કરો.",
+
+  "catalog.kurta_chanderi": "ચંદેરી સિલ્ક સ્ટ્રેટ કુર્તા",
+  "catalog.saree_banarasi": "બનારસી કતાન ઝરી સાડી",
+  "catalog.lehenga_mirror": "મિરર-વર્ક ફેસ્ટિવ લહેંગા",
+  "catalog.sherwani_silk": "આઇવરી રો સિલ્ક શેરવાની",
+  "catalog.dupatta_bandhani": "બાંધણી સિલ્ક દુપટ્ટા",
+
+  "color.crimson": "ઘેરો લાલ",
+  "color.gold": "એન્ટિક ગોલ્ડ",
+  "color.rani_pink": "રાની પિંક",
+  "color.ivory": "આઇવરી",
+  "color.mustard": "રાઈ પીળો"
+}
